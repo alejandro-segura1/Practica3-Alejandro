@@ -1,0 +1,12 @@
+D:\Practica 3\Practica3\Practica3\bin\Debug\Practica3.exe.config
+D:\Practica 3\Practica3\Practica3\bin\Debug\Practica3.exe
+D:\Practica 3\Practica3\Practica3\bin\Debug\Practica3.pdb
+D:\Practica 3\Practica3\Practica3\bin\Debug\Practica3.xml
+D:\Practica 3\Practica3\Practica3\obj\Debug\Practica3.vbprojAssemblyReference.cache
+D:\Practica 3\Practica3\Practica3\obj\Debug\Practica3.Form1.resources
+D:\Practica 3\Practica3\Practica3\obj\Debug\Practica3.Resources.resources
+D:\Practica 3\Practica3\Practica3\obj\Debug\Practica3.vbproj.GenerateResource.cache
+D:\Practica 3\Practica3\Practica3\obj\Debug\Practica3.vbproj.CoreCompileInputs.cache
+D:\Practica 3\Practica3\Practica3\obj\Debug\Practica3.exe
+D:\Practica 3\Practica3\Practica3\obj\Debug\Practica3.xml
+D:\Practica 3\Practica3\Practica3\obj\Debug\Practica3.pdb
